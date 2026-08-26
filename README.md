@@ -2,6 +2,10 @@
 
 [Claude Code Playbook](https://docs.claude-hunt.com) 강의의 실습용 저장소입니다. Next.js 와 shadcn/ui 로 시작하는 작은 Todo 앱을 단계별로 발전시키며 Claude Code 사용법을 익힙니다.
 
+## 프로젝트 소개
+
+할 일을 추가하고 완료 여부를 관리하는 간단한 Todo 앱입니다. shadcn/ui 컴포넌트로 구성된 UI 위에서 다크 모드 전환(`d` 키) 등의 기능을 실습하며, 각 챕터별 시작 브랜치를 통해 기능이 점진적으로 추가되는 과정을 따라갈 수 있습니다.
+
 ## 관련 링크
 
 - 강의 본문: https://docs.claude-hunt.com
@@ -16,7 +20,7 @@
 - TypeScript / ESLint / Prettier
 - 패키지 매니저: bun 1.3.6
 
-## 시작하기
+## 실행 방법
 
 ```bash
 bun install
